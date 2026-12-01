@@ -1,5 +1,6 @@
 ﻿using AdventOfCode.Days2024;
 using AdventOfCode.Days2025;
+using Day10 = AdventOfCode.Days2021.Day10;
 
 namespace AdventOfCode;
 
@@ -10,7 +11,7 @@ class Program
         var sessionToken = File.ReadAllText("../../../../session.txt").Trim();
         FileFetch.SetSessionToken(sessionToken);
         
-        new Day12().Run();
+        new Days2022.Day7().Run();
         
         Console.ReadKey();
     }
