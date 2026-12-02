@@ -11,7 +11,7 @@ class Program
         var sessionToken = File.ReadAllText("../../../../session.txt").Trim();
         FileFetch.SetSessionToken(sessionToken);
         
-        new Days2026.Day1().Run();
+        new Days2026.Day2().Run();
         
         Console.ReadKey();
     }
